@@ -105,6 +105,9 @@ function blob_fixup() {
         "${PATCHELF}" --remove-needed "libunwind.so" "${2}"
         "${PATCHELF}" --remove-needed "libbacktrace.so" "${2}"
         ;;
+    vendor/lib64/hw/fingerprint.msm8996.so)
+        "${PATCHELF}" --remove-needed "libandroid_runtime.so" "${2}"
+        ;;
     # Patch crashing issue in RIL library
     vendor/lib64/libril-qc-qmi-1.so)
         sed -i 's|\xfc\x0f\x1e\xf8\xfd\x7b\x01\xa9|\x00\x00\x80\xd2\xc0\x03\x5f\xd6|' "${2}"
