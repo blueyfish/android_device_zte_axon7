@@ -108,12 +108,8 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('libstdc++.so', 'libstdc++_vendor.so'),
     'vendor/lib/hw/camera.msm8996.so': blob_fixup()
         .binary_regex_replace(b'service.bootanim.exit', b'service.bootanim.zzzz'),
-    ('vendor/lib64/libril-qc-hal-qmi.so',
-     'vendor/lib64/libsettings.so'): blob_fixup()
-        .replace_needed('libprotobuf-cpp-full.so', 'libprotobuf-cpp-full-v29.so'),
     ('vendor/lib64/libwvhidl.so',
      'vendor/lib64/mediadrm/libwvdrmengine.so'): blob_fixup()
-        .replace_needed('libprotobuf-cpp-lite.so', 'libprotobuf-cpp-lite-v29.so')
         .add_needed('libcrypto_shim.so'),
     'vendor/lib64/hw/fingerprint.msm8996.so': blob_fixup()
         .remove_needed('libandroid_runtime.so')

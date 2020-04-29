@@ -482,8 +482,8 @@ vendor/lib/libQSEEComAPI.so
 vendor/bin/hw/android.hardware.drm@1.2-service.widevine|e130b8f1c8d46d8a185b00cba5ff8a2a871ee94c
 vendor/etc/init/android.hardware.drm@1.2-service.widevine.rc|dee5b7838ac561a2292e89fc0c4ccd1932224215
 vendor/etc/vintf/manifest/manifest_android.hardware.drm@1.2-service.widevine.xml|1b556a6b981dfe8c5d62311b59758d370dd6dd10
-vendor/lib64/libwvhidl.so|a701374f4c0a6b6924b3f81c304505db48b3f9e1|fec9abd694ec31ea106dd1857c6f80a5cb224795
-vendor/lib64/mediadrm/libwvdrmengine.so|9576cf6a0350a3b6fdc4982cede62c542f257011|faedecdff54d0828b8683fead82952d235105298
+vendor/lib64/libwvhidl.so|a701374f4c0a6b6924b3f81c304505db48b3f9e1|472841e2de51bcefa5c83b77da3098548143637c
+vendor/lib64/mediadrm/libwvdrmengine.so|9576cf6a0350a3b6fdc4982cede62c542f257011|21991a4e99417f3f188d801e809f1a7ff2ba7baf
 
 # Gatekeeper
 vendor/lib64/hw/gatekeeper.msm8996.so
@@ -610,8 +610,8 @@ vendor/bin/hvdcp_opti
 
 # IMS - from daisy
 product/app/uceShimService/uceShimService.apk:system_ext/app/uceShimService/uceShimService.apk|a4f64644c7c7f4340745df98d9da5e3243134b21
-product/lib64/lib-imscamera.so:system_ext/lib64/lib-imscamera.so|013f79908a56d9da489516f69d32b2e0e10cc9fd|dc8fbbfff7ad62220aa67224de7a4e64aa6b26a2
-product/lib64/lib-imsvideocodec.so:system_ext/lib64/lib-imsvideocodec.so|d2557183da4626805794529d0d60b01d9aac5588|a5db9f8fdd88f2625503f770c2be4fb2a407a090
+product/lib64/lib-imscamera.so:system_ext/lib64/lib-imscamera.so|013f79908a56d9da489516f69d32b2e0e10cc9fd|380dd27066cbebd592d17e80ebc7e09862d96d63
+product/lib64/lib-imsvideocodec.so:system_ext/lib64/lib-imsvideocodec.so|d2557183da4626805794529d0d60b01d9aac5588|10d35aac1817b9e10f08496bec108d944517374d
 product/lib64/lib-imsvt.so:system_ext/lib64/lib-imsvt.so|d650917fb938a70467f9b0f9f1319714278222cf
 product/lib64/lib-imsvtextutils.so:system_ext/lib64/lib-imsvtextutils.so|c8065a0ddf21c3ba9cffdc61c2b5b6488081b8be
 product/lib64/lib-imsvtutils.so:system_ext/lib64/lib-imsvtutils.so|8e9bba6bbad8e8e5d3cfa40831262db5c745e073
@@ -798,12 +798,12 @@ vendor/lib64/libqcmaputils.so|bc02f3f2cf2036c823e465f2bfbe7690201188bd
 vendor/lib64/libqcrilFramework.so|3d8f25d13533f6fa45a36b23feb250291b663370
 vendor/lib64/libqrtr.so|f4349657cad3dc73b6264b8e56c4978f145ef088
 vendor/lib64/libqsocket.so|8a1927456c480d66583cd1551bbe3f71d2bac42d
-vendor/lib64/libril-qc-hal-qmi.so|9f58de2abe6a3d67a341692c5870929a66f0b8b2|a386938394d9d6ea4370cb1e41dbfd04c1c9315c
+vendor/lib64/libril-qc-hal-qmi.so|9f58de2abe6a3d67a341692c5870929a66f0b8b2
 vendor/lib64/libril-qc-ltedirectdisc.so|0c1aafc35d913980ace095e1225ff5d7a95325dc
 vendor/lib64/libril-qc-radioconfig.so|6ebbd05820a8710059e402ec314e0674eb8fdca0
 vendor/lib64/libril-qcril-hook-oem.so|a7f9913f870e93760c6ecfd1548704e356d41e2c
 vendor/lib64/librilqmiservices.so|7c98179411c97d19b6f7ba4f5cc77a21304a26dc
-vendor/lib64/libsettings.so|a315356ae32b15c8300796e23aeb39c5e0da8d3d|a7fc051e2898cd58dfb06e7bda4f0f57a80172c6
+vendor/lib64/libsettings.so|a315356ae32b15c8300796e23aeb39c5e0da8d3d
 vendor/lib64/libsystem_health_mon.so|08c350ccb62970952b111459e31f80c22bca6d88
 vendor/lib64/qcrild_librilutils.so|c23470619690a34f7442fb6b26345de5dc4de880
 vendor/lib64/qtibus.so|ee4c36f06be6a4175fef97610bf1c1580a1c893f
