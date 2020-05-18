@@ -130,9 +130,6 @@ TARGET_TAP_TO_WAKE_NODE := "/proc/touchscreen/wake_gesture"
 # CNE and DPM
 BOARD_USES_QCNE := true
 
-# Crypto
-TARGET_HW_DISK_ENCRYPTION := true
-
 # Display
 BOARD_USES_ADRENO := true
 TARGET_CONTINUOUS_SPLASH_ENABLED := true
