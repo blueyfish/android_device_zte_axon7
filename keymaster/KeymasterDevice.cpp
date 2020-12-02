@@ -10,7 +10,6 @@
 #include <AndroidKeymaster3Device.h>
 #include <android/hardware/keymaster/3.0/IKeymasterDevice.h>
 #include <hardware/hardware.h>
-#include <hardware/keymaster0.h>
 #include <hardware/keymaster1.h>
 #include <hardware/keymaster2.h>
 #include <hardware/keymaster_defs.h>
@@ -65,20 +64,12 @@ extern "C" IKeymasterDevice* HIDL_FETCH_IKeymasterDevice(const char* name) {
         return ::keymaster::ng::CreateKeymasterDevice(km2_dev);
     }
 
-    // Fallback for KM0 or KM2 if ever present
-    if (mod->module_api_version < KEYMASTER_MODULE_API_VERSION_1_0) {
-        keymaster0_device_t* dev = nullptr;
-        if (keymaster0_open(mod, &dev)) {
-            return nullptr;
-        }
-        return ::keymaster::ng::CreateKeymasterDevice(dev);
-    } else {
-        keymaster2_device_t* dev = nullptr;
-        if (keymaster2_open(mod, &dev)) {
-            return nullptr;
-        }
-        return ::keymaster::ng::CreateKeymasterDevice(dev);
+    // Fallback for KM2 if ever present
+    keymaster2_device_t* dev = nullptr;
+    if (keymaster2_open(mod, &dev)) {
+        return nullptr;
     }
+    return ::keymaster::ng::CreateKeymasterDevice(dev);
 }
 
 }  // namespace implementation
