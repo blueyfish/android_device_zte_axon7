@@ -91,15 +91,16 @@ function blob_fixup() {
         sed -i "s|name=\"android.hidl.manager-V1.0-java|name=\"android.hidl.manager@1.0-java|g" "${2}"
         ;;
     # Shim libbase LogMessage functions
-    vendor/bin/imsrcsd)
-        "${PATCHELF}" --add-needed "libbase_shim.so" "${2}"
-        ;;
-    vendor/lib64/lib-uceservice.so)
-        "${PATCHELF}" --add-needed "libbase_shim.so" "${2}"
+    vendor/bin/imsrcsd|vendor/lib64/lib-uceservice.so)
+        for  LIBBASE_SHIM in $(grep -L "libbase_shim.so" "${2}"); do
+            "${PATCHELF}" --add-needed "libbase_shim.so" "$LIBBASE_SHIM"
+        done
         ;;
     # Shim libui GraphicBuffer lock functions
     system_ext/lib/lib-imsvideocodec.so|system_ext/lib64/lib-imsvideocodec.so|vendor/lib/libFNVfbEngineHAL.so|vendor/lib/libZEffectLib.so)
-        "${PATCHELF}" --add-needed "libui_shim.so" "${2}"
+        for LIBUI_SHIM in $(grep -L "libui_shim.so" "${2}"); do
+            "${PATCHELF}" --add-needed "libui_shim.so" "$LIBUI_SHIM"
+        done
         ;;
     # Patch service.bootanim.exit in camera HAL
     vendor/lib/hw/camera.msm8996.so)
