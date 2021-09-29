@@ -183,6 +183,11 @@ PRODUCT_PROPERTY_OVERRIDES += \
     ro.vendor.sensors.smd=false \
     ro.vendor.sensors.sta_detect=false
 
+# SoC
+PRODUCT_PRODUCT_PROPERTIES += \
+    ro.soc.manufacturer=Qualcomm \
+    ro.soc.model=MSM8996
+
 # TimeService
 PRODUCT_PROPERTY_OVERRIDES += \
     persist.timed.enable=true
