@@ -361,7 +361,7 @@ PRODUCT_ODM_PROPERTIES += \
 # Ramdisk
 PRODUCT_PACKAGES += \
     fstab.qcom \
-    fstab.qcom_ramdisk \
+    fstab.qcom.ramdisk \
     init.qcom.power.rc \
     init.qcom.rc \
     init.qcom.sh \
