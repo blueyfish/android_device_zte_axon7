@@ -89,6 +89,7 @@ PRODUCT_PROPERTY_OVERRIDES += \
 PRODUCT_PROPERTY_OVERRIDES += \
     debug.egl.hw=1 \
     debug.gralloc.gfx_ubwc_disable=0 \
+    debug.renderengine.backend=threaded \
     debug.sf.enable_hwc_vds=1 \
     debug.hwui.use_buffer_age=false \
     debug.sf.hw=1 \
