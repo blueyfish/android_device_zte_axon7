@@ -96,6 +96,10 @@ function blob_fixup() {
     system_ext/lib/lib-imsvideocodec.so|system_ext/lib64/lib-imsvideocodec.so|vendor/lib/libFNVfbEngineHAL.so|vendor/lib/libZEffectLib.so)
         grep -q "libui_shim.so" "${2}" || "${PATCHELF}" --add-needed "libui_shim.so" "${2}"
         ;;
+    # Shim libgui GraphicBufferProducer functions
+    system_ext/lib64/lib-imsvt.so)
+        grep -q "libgui_shim.so" "${2}" || "${PATCHELF}" --add-needed "libgui_shim.so" "${2}"
+        ;;
     # Patch service.bootanim.exit in camera HAL
     vendor/lib/hw/camera.msm8996.so)
         sed -i "s/service.bootanim.exit/service.bootanim.zzzz/g" "${2}"

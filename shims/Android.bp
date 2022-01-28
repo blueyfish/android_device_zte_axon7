@@ -51,6 +51,17 @@ cc_library_shared {
     srcs: ["PermissionCache.cpp"],
 }
 
+cc_library {
+    name: "libgui_shim",
+    srcs: ["GraphicBufferProducer.cpp"],
+    shared_libs: [
+        "libgui",
+        "libutils",
+    ],
+    compile_multilib: "64",
+    system_ext_specific: true,
+}
+
 // libimg_utils.so
 genrule {
     name: "libimg_utils_shim_srcs",

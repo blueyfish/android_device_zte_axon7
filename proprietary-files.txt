@@ -814,7 +814,7 @@ system/lib64/libdiag_system.so:system_ext/lib64/libdiag_system.so|4d2616ea4d6582
 system/lib64/lib-imscamera.so:system_ext/lib64/lib-imscamera.so|467d80cb934902a5aff5628815bbe2bc4d91c847
 system/lib64/lib-imsvideocodec.so:system_ext/lib64/lib-imsvideocodec.so|d6e58045331dce65dabd58d0fa3c82eda8b758ff
 system/lib64/lib-imsvtextutils.so:system_ext/lib64/lib-imsvtextutils.so|4f71ad895e7a76341b5445ab4faa7861a877349f
-system/lib64/lib-imsvt.so:system_ext/lib64/lib-imsvt.so|d24ee8915f66d87805b2ee576a821ee11ef991bb
+system/lib64/lib-imsvt.so:system_ext/lib64/lib-imsvt.so|15a241a8056d29645d170981ae997135f167d880
 system/lib64/lib-imsvtutils.so:system_ext/lib64/lib-imsvtutils.so|857bb6659020cc19244c3e6791c005fc5b71843a
 system/lib64/librcc.so:system_ext/lib64/librcc.so|772073ca428c67865c671a3e7b642beb347d10fa
 system/lib64/vendor.qti.imsrtpservice@1.0.so:system_ext/lib64/vendor.qti.imsrtpservice@1.0.so|47b03575cf93f607b847d07f6ef6f8e516314260

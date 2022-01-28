@@ -407,6 +407,7 @@ PRODUCT_PACKAGES += \
     libbinder_shim \
     libcutils_shim \
     libcutils_shim.vendor \
+    libgui_shim \
     libui_shim \
     libui_shim.vendor \
     libimg_utils_shim
