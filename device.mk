@@ -95,7 +95,6 @@ PRODUCT_PACKAGES += \
     android.hardware.audio@4.0-impl \
     android.hardware.audio.effect@4.0-impl \
     android.hardware.audio.service \
-    audio.a2dp.default \
     audio_amplifier.msm8996 \
     audio.primary.msm8996 \
     audio.r_submix.default \
