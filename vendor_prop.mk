@@ -101,6 +101,7 @@ PRODUCT_PROPERTY_OVERRIDES += \
     ro.qualcomm.display.paneltype=1 \
     ro.sf.lcd_density=640 \
     vendor.display.disable_rotator_split=1 \
+    vendor.display.disable_scaler=1 \
     vendor.display.disable_skip_validate=1 \
     vendor.display.enable_default_color_mode=1 \
     vendor.display.perf_hint_window=50 \
