@@ -553,9 +553,6 @@ vendor/lib/libgsl.so|d7da6a1bfdf3ae420ba5c3d4430463091330430a
 vendor/lib/libllvm-glnext.so|ce82c2b8b5d4dd7d913101b7c59cbbbe77a24c3a
 vendor/lib/libllvm-qcom.so|592de29030d7bc245e5f3e6a3d4bbe9c162148e7
 vendor/lib/libOpenCL.so|4afbe035c27fc854280edc3c18059ef30496c69a
-vendor/lib/librs_adreno_sha1.so|28201ce01c442df4389273245be313ff4a741d6e
-vendor/lib/librs_adreno.so|ba25a90ae42d2f451028bf63fdf6909840d699c7
-vendor/lib/libRSDriver_adreno.so|eab645758266413ce0b915e1155458f4b759541d
 vendor/lib/libscalar.so|7ac579768ffd2caee903d69d8fd3f7918b04ffbe
 vendor/lib64/egl/eglSubDriverAndroid.so|438e77641bdea3e3a02678c2e57801c2c75e118d
 vendor/lib64/egl/libEGL_adreno.so|2900dc9d9647b40e85bb7847629526771978eb40
@@ -573,9 +570,6 @@ vendor/lib64/libgsl.so|fa7a6bc991a689e76dfb592fe662c9489d9d4774
 vendor/lib64/libllvm-glnext.so|825f478e1162ce8f8487a1f5618fcd7dd6dc6ea2
 vendor/lib64/libllvm-qcom.so|ccdf3e03446d18fbad9c30327a8978c95fb6d7f5
 vendor/lib64/libOpenCL.so|88c812426cae42ecf0fccd72a62d38dda5ded00b
-vendor/lib64/librs_adreno_sha1.so|f9d28682f9c219dfe086da9f3a15aaddbcd38a05
-vendor/lib64/librs_adreno.so|1b894b53ef85039b6119f2d48820978192e3aeed
-vendor/lib64/libRSDriver_adreno.so|3ef770583adf464d3faed3b0cf6a4b05ac99d6f7
 vendor/lib64/libscalar.so|b7feb3266d5bccab8b26c49eea6ac8e295192f9a
 
 # Graphics (HDR) - from daisy - QKQ1.191002.002
