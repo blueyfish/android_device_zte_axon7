@@ -94,7 +94,7 @@ ro.frp.pst=/dev/block/platform/soc/624000.ufshc/by-name/frp
 # Graphics
 debug.egl.hw=1
 debug.gralloc.gfx_ubwc_disable=0
-debug.renderengine.backend=threaded
+debug.renderengine.backend=skiaglthreaded
 debug.sf.enable_hwc_vds=1
 debug.hwui.use_buffer_age=false
 debug.sf.hw=1
