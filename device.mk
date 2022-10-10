@@ -408,6 +408,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     libbase_shim \
     libui_shim \
+    libui_shim.vendor \
     libcutils_shim
 
 # Soong namespaces
