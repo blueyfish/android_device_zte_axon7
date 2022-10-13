@@ -21,18 +21,6 @@ cc_library {
     vendor: true
 }
 
-cc_library_shared {
-    name: "libui_shim",
-
-    srcs: [
-        "Fence.cpp",
-        "GraphicBuffer.cpp",
-    ],
-    shared_libs: ["libui"],
-    vendor_available: true,
-    system_ext_specific: true,
-}
-
 cc_library {
     name: "libcutils_shim",
     srcs: [
@@ -49,17 +37,6 @@ cc_library_shared {
     vendor: true,
     compile_multilib: "64",
     srcs: ["PermissionCache.cpp"],
-}
-
-cc_library {
-    name: "libgui_shim",
-    srcs: ["GraphicBufferProducer.cpp"],
-    shared_libs: [
-        "libgui",
-        "libutils",
-    ],
-    compile_multilib: "64",
-    system_ext_specific: true,
 }
 
 // libimg_utils.so
