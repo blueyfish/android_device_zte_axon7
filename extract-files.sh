@@ -69,9 +69,7 @@ function blob_fixup() {
         ;;
     # Provide shim for libdpmframework.so
     system_ext/lib64/libdpmframework.so)
-        for  LIBCUTILS_SHIM in $(grep -L "libcutils_shim.so" "${2}"); do
-            "${PATCHELF}" --add-needed "libcutils_shim.so" "$LIBCUTILS_SHIM"
-        done
+        grep -q "libcutils_shim.so" "${2}" || "${PATCHELF}" --add-needed "libcutils_shim.so" "${2}"
         ;;
     # Load NXP container profiles from vendor
     vendor/lib/libtfa9890.so)
@@ -92,15 +90,11 @@ function blob_fixup() {
         ;;
     # Shim libbase LogMessage functions
     vendor/bin/imsrcsd|vendor/lib64/lib-uceservice.so)
-        for  LIBBASE_SHIM in $(grep -L "libbase_shim.so" "${2}"); do
-            "${PATCHELF}" --add-needed "libbase_shim.so" "$LIBBASE_SHIM"
-        done
+        grep -q "libbase_shim.so" "${2}" || "${PATCHELF}" --add-needed "libbase_shim.so" "${2}"
         ;;
     # Shim libui GraphicBuffer lock functions
     system_ext/lib/lib-imsvideocodec.so|system_ext/lib64/lib-imsvideocodec.so|vendor/lib/libFNVfbEngineHAL.so|vendor/lib/libZEffectLib.so)
-        for LIBUI_SHIM in $(grep -L "libui_shim.so" "${2}"); do
-            "${PATCHELF}" --add-needed "libui_shim.so" "$LIBUI_SHIM"
-        done
+        grep -q "libui_shim.so" "${2}" || "${PATCHELF}" --add-needed "libui_shim.so" "${2}"
         ;;
     # Patch service.bootanim.exit in camera HAL
     vendor/lib/hw/camera.msm8996.so)
