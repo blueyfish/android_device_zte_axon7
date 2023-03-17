@@ -685,15 +685,15 @@ vendor/bin/pm-service|8a521f14576d0d2edf03b4500a54379d37e15d4e
 vendor/lib64/libperipheral_client.so|20c8ab21fe28e41f60b59af0ba72de9f6b1996d2
 vendor/lib/libperipheral_client.so|b75a6adac094ddcd6ded9415cae83e18d1e7e5d0
 
-# Postprocessing - from LA.UM.8.6.r1-01900-89xx.0
-vendor/bin/hw/vendor.display.color@1.0-service|633a0a4bed08202ef3799275f06920eb4382db31
-vendor/bin/mm-pp-dpps|b6232bb606d3a825c49db06d887c77f23c950069
+# Postprocessing - from op3 - PKQ1.181203.001
+vendor/bin/hw/vendor.display.color@1.0-service|2ca340c7fd7689ac8ddf36f948fd95a7cd3bfc2e
+vendor/bin/mm-pp-dpps|c89656e2349f6c81fe9a26e7c70e304ea77e1079
 vendor/etc/init/vendor.display.color@1.0-service.rc|5ad673f879b3685a0e79b5633437e5499cb94f48
-vendor/lib64/libdisp-aba.so|0444e77190b509144d9a6730034c000324703c93
-vendor/lib64/vendor.display.color@1.0.so|26e35e9283f242bc7771bd40fbfbb0d95ef8951d
-vendor/lib64/vendor.display.color@1.1.so|88fd94a85552a0d8c13f363541c5a5b8933ea1f2
-vendor/lib64/vendor.display.color@1.2.so|4c8662c993e4af6df2d6ebc4101caee0d629e0d2
-vendor/lib64/vendor.display.postproc@1.0.so|40910c332df5288c60bae04f99747c526b5499bd
+vendor/lib64/libdisp-aba.so|95cafbc303cbf3017c7f10276454ef908b258b1c
+vendor/lib64/vendor.display.color@1.0.so|36076bbab860b6099b20087a4a036e31f910b080
+vendor/lib64/vendor.display.color@1.1.so|b33cbfa78d4f2dae56e0eff867b2e4f5ee81cf87
+vendor/lib64/vendor.display.color@1.2.so|0951ba1a52ff9437e4bad207675e658a822283f7
+vendor/lib64/vendor.display.postproc@1.0.so|33f73645cb390622180f20ac686dba14e0a01841
 
 # Power-off alarm - from LA.UM.8.6.r1-01900-89xx.0
 -product/app/PowerOffAlarm/PowerOffAlarm.apk|2399da8803ff7229476611f371fc435f48138881
