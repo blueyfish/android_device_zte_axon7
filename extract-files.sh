@@ -123,7 +123,7 @@ function blob_fixup() {
         "${PATCHELF}" --set-soname "vulkan.msm8996.so" "${2}"
         ;;
     # Fix protobuf missing symbol
-    vendor/lib64/libwvhidl.so)
+    vendor/lib64/libwvhidl.so|vendor/lib/mediadrm/libwvdrmengine.so|vendor/lib64/mediadrm/libwvdrmengine.so)
         "${PATCHELF}" --replace-needed "libprotobuf-cpp-lite.so" "libprotobuf-cpp-lite-v28.so" "${2}"
         ;;
     vendor/lib64/libsettings.so)
