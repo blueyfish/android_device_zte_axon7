@@ -14,13 +14,6 @@
 // limitations under the License.
 //
 
-cc_library_shared {
-    name: "libbinder_shim",
-    vendor: true,
-    compile_multilib: "64",
-    srcs: ["PermissionCache.cpp"],
-}
-
 // libimg_utils.so
 genrule {
     name: "libimg_utils_shim_srcs",
