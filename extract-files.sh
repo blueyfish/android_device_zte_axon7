@@ -151,6 +151,10 @@ function blob_fixup() {
     vendor/bin/gx_fpd|vendor/lib/libchromaflash.so|vendor/lib/libmmcamera_hdr_gb_lib.so|vendor/lib/liboptizoom.so|vendor/lib/libseemore.so|vendor/lib/libtrueportrait.so|vendor/lib/libtsvideoprocess.so|vendor/lib/libubifocus.so|vendor/lib/libFNVfbEngineHAL.so|vendor/lib64/hw/gxfingerprint.default.so|vendor/lib64/hw/fingerprint.msm8996.so|vendor/lib64/libfp_client.so|vendor/lib64/libfpnav.so|vendor/lib64/libfpservice.so)
         "${PATCHELF}" --replace-needed "libstdc++.so" "libstdc++_vendor.so" "${2}"
         ;;
+    # Use libutils-v33 for pm-service
+    vendor/bin/pm-service)
+        grep -q libutils-v33.so "${2}" || "${PATCHELF}" --add-needed "libutils-v33.so" "${2}"
+        ;;
     esac
 }
 
