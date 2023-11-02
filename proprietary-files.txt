@@ -38,9 +38,9 @@ vendor/lib/rfsa/adsp/libvpp_svc_skel.so
 vendor/lib/rfsa/adsp/us-syncproximity.so
 
 # ANT+ (system) - from enchilada - PKQ1.180716.001
-system/lib64/com.qualcomm.qti.ant@1.0.so|199481b290856fb63f5c5bf6def426b43309becb
+system/lib64/com.qualcomm.qti.ant@1.0.so|a393e4da10096e31fa89593989b893451a8df22b
 -system/lib64/libantradio.so|fb958cb68c99c71455f969afdf96225f5110f0df
-system/lib/com.qualcomm.qti.ant@1.0.so|fcd6a7130c480bfe4e4d9cc00702ed8444cddc82
+system/lib/com.qualcomm.qti.ant@1.0.so|c59e09a12e08d2475e56ae2662472cebd8339128
 -system/lib/libantradio.so|7506f2577f2f1068688b623ca85e432be9c3dac9
 
 # ANT+ (vendor)
@@ -685,7 +685,7 @@ vendor/lib64/libperipheral_client.so|20c8ab21fe28e41f60b59af0ba72de9f6b1996d2
 vendor/lib/libperipheral_client.so|b75a6adac094ddcd6ded9415cae83e18d1e7e5d0
 
 # Postprocessing - from op3 - PKQ1.181203.001
-vendor/bin/hw/vendor.display.color@1.0-service|2ca340c7fd7689ac8ddf36f948fd95a7cd3bfc2e
+vendor/bin/hw/vendor.display.color@1.0-service|da8ce4ce6dade6a1c750a62c95956617b68ecdee
 vendor/bin/mm-pp-dpps|c89656e2349f6c81fe9a26e7c70e304ea77e1079
 vendor/etc/init/vendor.display.color@1.0-service.rc|5ad673f879b3685a0e79b5633437e5499cb94f48
 vendor/lib64/libdisp-aba.so|95cafbc303cbf3017c7f10276454ef908b258b1c
@@ -753,7 +753,7 @@ system/framework/QtiTelephonyServicelibrary.jar:system_ext/framework/QtiTelephon
 system/framework/uimlpalibrary.jar:system_ext/framework/uimlpalibrary.jar|468e695d7029af7b39d4502b4a3a1ec9e0a610ba
 system/lib64/libvendorcfg.so:vendor/lib64/libvendorcfg.so|db29f98af23f824fbce14bccba61c0aee00ac450
 system/priv-app/qcrilmsgtunnel/qcrilmsgtunnel.apk:system_ext/priv-app/qcrilmsgtunnel/qcrilmsgtunnel.apk|1d399b288e849de7f6d84db67b9da2a77d39ec2c
-vendor/bin/ATFWD-daemon|ed393ba98ea7df5650e72c751e6811e49ea3eae6
+vendor/bin/ATFWD-daemon|d3fe6204cb3efbde79fe72f4cb0de0bdb9bc100c
 vendor/bin/ipacm-diag|8f5bbcc906b01d0e84ed026b724c8ba5922690a8
 vendor/bin/netmgrd|f5ce9d1f5570fe17f51256585beccb77ad1375c8
 vendor/bin/qti|57132bc93bdbc1974b5033512bd6a5b417bc5550
@@ -770,7 +770,7 @@ vendor/lib64/libqcmaputils.so|0836b52e5d0fc89ea819bb7d600c3a53ef059a51
 vendor/lib64/libqsocket.so|3799e723be152c31c270f93a64e2865c0d9e86c4
 vendor/lib64/libqrtr.so|83676274fde1056a0507b4100a3a5423f5af5021
 vendor/lib64/libril-qc-ltedirectdisc.so|1ade6b943a2af4abecd42dc44eeb482fec5cd746
-vendor/lib64/libril-qc-qmi-1.so|365948f093c237dcf7d0c7dd9f86898106474725
+vendor/lib64/libril-qc-qmi-1.so|b8cd2974cd33f9df7be2baabe7ce43e61182101a
 vendor/lib64/libril-qc-radioconfig.so|7fe263c657b66a34248c4f4b2dffcd98e9c38951
 vendor/lib64/libril-qcril-hook-oem.so|bf79b18d19393b94c9c3040f06bd988858716b56
 vendor/lib64/librilqmiservices.so|b1329745be4f2d1882dd438e60e3362aea092f1e
@@ -805,33 +805,33 @@ product/etc/permissions/telephony_product_privapp-permissions-qti.xml|68901007ba
 product/framework/qti-telephony-common.jar|11d6b89b31a9bf65218b3676c2bbd296275b1932
 
 # RIL - IMS - from fujisan - OPM1.171019.026
-system/lib64/com.qualcomm.qti.imscmservice@1.0.so:system_ext/lib64/com.qualcomm.qti.imscmservice@1.0.so|f3f5ae003f520b5e0f02640475cc2adb5cfa2b7b
+system/lib64/com.qualcomm.qti.imscmservice@1.0.so:system_ext/lib64/com.qualcomm.qti.imscmservice@1.0.so|5ac3f5b2b9b36b5d6e05864f74df230a200a498b
 system/lib64/libdiag_system.so:system_ext/lib64/libdiag_system.so|4d2616ea4d6582ac7640e78012ae2eac9d41c53e
 system/lib64/lib-imscamera.so:system_ext/lib64/lib-imscamera.so|467d80cb934902a5aff5628815bbe2bc4d91c847
 system/lib64/lib-imsvideocodec.so:system_ext/lib64/lib-imsvideocodec.so|d6e58045331dce65dabd58d0fa3c82eda8b758ff
 system/lib64/lib-imsvtextutils.so:system_ext/lib64/lib-imsvtextutils.so|4f71ad895e7a76341b5445ab4faa7861a877349f
-system/lib64/lib-imsvt.so:system_ext/lib64/lib-imsvt.so|15a241a8056d29645d170981ae997135f167d880
+system/lib64/lib-imsvt.so:system_ext/lib64/lib-imsvt.so|b2511eb8ba7ab58a5452f4174f6749bc6ba4b14b
 system/lib64/lib-imsvtutils.so:system_ext/lib64/lib-imsvtutils.so|857bb6659020cc19244c3e6791c005fc5b71843a
 system/lib64/librcc.so:system_ext/lib64/librcc.so|772073ca428c67865c671a3e7b642beb347d10fa
 system/lib64/vendor.qti.imsrtpservice@1.0.so:system_ext/lib64/vendor.qti.imsrtpservice@1.0.so|47b03575cf93f607b847d07f6ef6f8e516314260
-system/lib/com.qualcomm.qti.imscmservice@1.0.so:system_ext/lib/com.qualcomm.qti.imscmservice@1.0.so|7b3053e3ad0b467a55a26306bc2dd6eca138a6ae
+system/lib/com.qualcomm.qti.imscmservice@1.0.so:system_ext/lib/com.qualcomm.qti.imscmservice@1.0.so|4a78ef924331f7471dcfbd08aa2bf98a6e0a652d
 system/lib/libdiag_system.so:system_ext/lib/libdiag_system.so|ffcb0d604fdf902331b03ef6f8fe2948bfae57a3
 system/lib/lib-imscamera.so:system_ext/lib/lib-imscamera.so|1fa4dcec45f8e3a3cefeb970e7d5cc419706ce50
 system/lib/lib-imsvideocodec.so:system_ext/lib/lib-imsvideocodec.so|4938622350e0298a1204c859fdbbe9fef57bc6fd
 system/lib/lib-imsvtextutils.so:system_ext/lib/lib-imsvtextutils.so|ad1a0691b60fe6ca97b051533c9a845a5fd25f0d
 system/lib/lib-imsvtutils.so:system_ext/lib/lib-imsvtutils.so|d89e8adda28ebf3e14e7245ef6885da790f6f351
 system/lib/librcc.so:system_ext/lib/librcc.so|a6ec735f5f2fe9d76411d64338d51741cda47b7a
-system/lib/vendor.qti.imsrtpservice@1.0.so:system_ext/lib/vendor.qti.imsrtpservice@1.0.so|4f089deff583e1c745a394679f65411634452d2f
+system/lib/vendor.qti.imsrtpservice@1.0.so:system_ext/lib/vendor.qti.imsrtpservice@1.0.so|7a32a2fff7ac94f505631b699e18ae345c1b5c66
 vendor/bin/imsdatadaemon|aa90b780e0b0072a317d79789d23f23d694476ba
 vendor/bin/imsqmidaemon|0052efbf4e51bbafec10f33902616723ce38da2a
 vendor/bin/imsrcsd|e2ffda98510805e741a0c3faf424ee73f015974d
-vendor/bin/ims_rtp_daemon|eb935a203040a90542e95c125538b0904ed8cc53
+vendor/bin/ims_rtp_daemon|0f2da249d8d0e8c7fd39d9cf045e8cc63a183f4d
 vendor/lib64/com.qualcomm.qti.imscmservice@1.0_vendor.so|2bd0e10950fd516dfed2c58ec2dd8dd6776967d0
 vendor/lib64/lib-dplmedia.so|9fb34be4f8daf4c5063221e77be79987fec644db
 vendor/lib64/lib-imscmservice.so|a8f86417011c35d15696f04103e5ec0ccc3c121e
 vendor/lib64/lib-imsdpl.so|46bd4f27829db40a84cc235c6ea29aef6b3f30a7
 vendor/lib64/lib-imsqimf.so|663452e4fb291bb61f55990f72dcd4b6e6f1da1d
-vendor/lib64/lib-imsrcs-v2.so|6e2ac62ba3c3e82638342834106d45b43305ae29
+vendor/lib64/lib-imsrcs-v2.so|ed4be63082877676e97f9e7d4907b393bb740c02
 vendor/lib64/lib-imsSDP.so|e8ba1f66b0f2a78a2498bc5b4825753cc5987050
 vendor/lib64/lib-imsxml.so|38816a595475c389dfa16a4d15defc17641892e4
 vendor/lib64/lib-rtpcommon.so|8a69462adc13b0b246378f7ee9fb962728e2fad2
@@ -839,7 +839,7 @@ vendor/lib64/lib-rtpcore.so|a519bf323f60db49e580e8c25f72d87f48c73743
 vendor/lib64/lib-rtpdaemoninterface.so|499d14c0aa291f523d2eeaa03d43ccd39382d3a8
 vendor/lib64/lib-rtpsl.so|0cee3a96079a827de588a731ac8745a6790f6277
 vendor/lib64/lib-siputility.so|2bce33c28993ddb44d0d47eb3c5b4f774cc204d7
-vendor/lib64/lib-uceservice.so|afcc1ef17560690946e25c7a23b44e197a7f7a43
+vendor/lib64/lib-uceservice.so|46206a21ba77af19bd025afd226870db49d9d7f5
 vendor/lib64/vendor.qti.imsrtpservice@1.0-service-Impl.so|31cd91c71c5e75c03e8d13e8d3a0f60a50036352
 vendor/lib64/vendor.qti.imsrtpservice@1.0_vendor.so|638dcb0895d9526eda562d04cbffeda6e2933abe
 vendor/lib/com.qualcomm.qti.imscmservice@1.0_vendor.so|5a630a12a436a73a0bf057699b2a98df1f7ab86f

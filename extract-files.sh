@@ -155,6 +155,10 @@ function blob_fixup() {
     vendor/bin/pm-service)
         grep -q libutils-v33.so "${2}" || "${PATCHELF}" --add-needed "libutils-v33.so" "${2}"
         ;;
+    # Use libhidlbase-v32 for select Android P blobs
+    system/lib*/com.qualcomm.qti.ant@1.0.so|system_ext/lib/com.qualcomm.qti.imscmservice@1.0.so|system_ext/lib/vendor.qti.imsrtpservice@1.0.so|system_ext/lib64/com.qualcomm.qti.imscmservice@1.0.so|system_ext/lib64/lib-imsvt.so|vendor/bin/ATFWD-daemon|vendor/bin/hw/vendor.display.color@1.0-service|vendor/bin/ims_rtp_daemon|vendor/lib64/hw/com.qualcomm.qti.ant@1.0-impl.so|vendor/lib64/lib-imsrcs-v2.so|vendor/lib64/lib-uceservice.so|vendor/lib64/libril-qc-qmi-1.so)
+        "${PATCHELF}" --replace-needed "libhidlbase.so" "libhidlbase-v32.so" "${2}"
+        ;;
     esac
 }
 
