@@ -40,8 +40,6 @@ vendor/lib/rfsa/adsp/us-syncproximity.so
 # ANT+ (system) - from enchilada - PKQ1.180716.001
 system/lib64/com.qualcomm.qti.ant@1.0.so|a393e4da10096e31fa89593989b893451a8df22b
 -system/lib64/libantradio.so|fb958cb68c99c71455f969afdf96225f5110f0df
-system/lib/com.qualcomm.qti.ant@1.0.so|c59e09a12e08d2475e56ae2662472cebd8339128
--system/lib/libantradio.so|7506f2577f2f1068688b623ca85e432be9c3dac9
 
 # ANT+ (vendor)
 vendor/lib64/hw/com.qualcomm.qti.ant@1.0-impl.so
@@ -484,7 +482,6 @@ vendor/lib/libQSEEComAPI.so
 vendor/bin/hw/android.hardware.drm@1.2-service.widevine|e130b8f1c8d46d8a185b00cba5ff8a2a871ee94c
 vendor/etc/init/android.hardware.drm@1.2-service.widevine.rc|dee5b7838ac561a2292e89fc0c4ccd1932224215
 vendor/etc/vintf/manifest/manifest_android.hardware.drm@1.2-service.widevine.xml|1b556a6b981dfe8c5d62311b59758d370dd6dd10
-vendor/lib/mediadrm/libwvdrmengine.so|501c3933848a502ce2041d50fea8f54f81e8f1d6
 vendor/lib64/libwvhidl.so|9b9382e5be9b65fafb22c79d64246b89dbeb0699
 vendor/lib64/mediadrm/libwvdrmengine.so|3c02e4bda042c997e9c604b43766a91f9b8324d2
 
@@ -597,7 +594,6 @@ vendor/lib64/libsdmextension.so|47b7fcfb790df4417654c566af1a8a74d4bf3e2f
 vendor/lib64/libtinyxml2_1.so|56d4d5d0ea010f951de219c7b9fd2c9695a5b9d2
 
 # Graphics (Vulkan) - from daisy - QKQ1.191002.002
-vendor/lib/hw/vulkan.msm8953.so:vendor/lib/hw/vulkan.msm8996.so|96e694ff485524699bfc8f019d36c984028e42cf
 vendor/lib64/hw/vulkan.msm8953.so:vendor/lib64/hw/vulkan.msm8996.so|9ad22bd5b521a327fbae82e1dac432c431804d67
 
 # Graphics firmware

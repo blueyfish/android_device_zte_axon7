@@ -137,11 +137,11 @@ function blob_fixup() {
         sed -i "s|/data/vendor/misc/audio/acdbdata/delta/|/data/vendor/audio/acdbdata/delta/\x00\x00\x00\x00\x00|g" "${2}"
         ;;
     # Fix soname for Vulkan libraries
-    vendor/lib/hw/vulkan.msm8996.so|vendor/lib64/hw/vulkan.msm8996.so)
+    vendor/lib64/hw/vulkan.msm8996.so)
         "${PATCHELF}" --set-soname "vulkan.msm8996.so" "${2}"
         ;;
     # Fix protobuf missing symbol
-    vendor/lib64/libwvhidl.so|vendor/lib/mediadrm/libwvdrmengine.so|vendor/lib64/mediadrm/libwvdrmengine.so)
+    vendor/lib64/libwvhidl.so|vendor/lib64/mediadrm/libwvdrmengine.so)
         "${PATCHELF}" --replace-needed "libprotobuf-cpp-lite.so" "libprotobuf-cpp-lite-v28.so" "${2}"
         ;;
     vendor/lib64/libsettings.so)
@@ -156,7 +156,7 @@ function blob_fixup() {
         grep -q libutils-v33.so "${2}" || "${PATCHELF}" --add-needed "libutils-v33.so" "${2}"
         ;;
     # Use libhidlbase-v32 for select Android P blobs
-    system/lib*/com.qualcomm.qti.ant@1.0.so|system_ext/lib/com.qualcomm.qti.imscmservice@1.0.so|system_ext/lib/vendor.qti.imsrtpservice@1.0.so|system_ext/lib64/com.qualcomm.qti.imscmservice@1.0.so|system_ext/lib64/lib-imsvt.so|vendor/bin/ATFWD-daemon|vendor/bin/hw/vendor.display.color@1.0-service|vendor/bin/ims_rtp_daemon|vendor/lib64/hw/com.qualcomm.qti.ant@1.0-impl.so|vendor/lib64/lib-imsrcs-v2.so|vendor/lib64/lib-uceservice.so|vendor/lib64/libril-qc-qmi-1.so)
+    system/lib64/com.qualcomm.qti.ant@1.0.so|system_ext/lib/com.qualcomm.qti.imscmservice@1.0.so|system_ext/lib/vendor.qti.imsrtpservice@1.0.so|system_ext/lib64/com.qualcomm.qti.imscmservice@1.0.so|system_ext/lib64/lib-imsvt.so|vendor/bin/ATFWD-daemon|vendor/bin/hw/vendor.display.color@1.0-service|vendor/bin/ims_rtp_daemon|vendor/lib64/hw/com.qualcomm.qti.ant@1.0-impl.so|vendor/lib64/lib-imsrcs-v2.so|vendor/lib64/lib-uceservice.so|vendor/lib64/libril-qc-qmi-1.so)
         "${PATCHELF}" --replace-needed "libhidlbase.so" "libhidlbase-v32.so" "${2}"
         ;;
     esac
