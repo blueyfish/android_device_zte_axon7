@@ -66,9 +66,6 @@ persist.vendor.camera.preview.ubwc=0
 persist.vendor.camera.stats.test=5
 persist.vendor.camera.video.ubwc=0
 
-# Charger
-ro.charger.enable_suspend=true
-
 # CNE
 persist.vendor.cne.feature=1
 
