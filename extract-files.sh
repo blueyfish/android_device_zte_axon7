@@ -64,7 +64,7 @@ function blob_fixup() {
         sed -i "s/\/system\/product\/framework\//\/system\/system_ext\/framework\//g" "${2}"
         ;;
     # Move telephony packages to /system_ext
-    system_ext/etc/permissions/qcrilhook.xml|system_ext/etc/permissions/lpa.xml|system_ext/etc/permissions/telephonyservice.xml)
+    system_ext/etc/permissions/qcrilhook.xml|system_ext/etc/permissions/lpa.xml)
         sed -i "s/\/system\/framework\//\/system\/system_ext\/framework\//g" "${2}"
         ;;
     # Provide libcutils string functions
