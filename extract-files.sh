@@ -139,6 +139,12 @@ function blob_fixup() {
     system/lib64/com.qualcomm.qti.ant@1.0.so|vendor/bin/hw/vendor.display.color@1.0-service|vendor/lib64/hw/com.qualcomm.qti.ant@1.0-impl.so)
         "${PATCHELF}" --replace-needed "libhidlbase.so" "libhidlbase-v32.so" "${2}"
         ;;
+    # Use lineage radio config wrapper
+    vendor/lib64/libril-qc-hal-qmi.so)
+        for v in 1.{0..2}; do
+            sed -i "s|android.hardware.radio.config@${v}.so|android.hardware.radio.c_shim@${v}.so|g" "${2}"
+        done
+        ;;
     esac
 }
 
