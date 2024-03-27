@@ -44,6 +44,9 @@ lib_fixups: lib_fixups_user_type = {
         'vendor.qti.imsrtpservice@2.1',
     ): lib_fixup_vendor_suffix,
     (
+        'android.hardware.radio.c_shim@1.0',
+        'android.hardware.radio.c_shim@1.1',
+        'android.hardware.radio.c_shim@1.2',
         'libwifi-hal-ctrl',
     ): lib_fixup_remove,
 }
@@ -127,6 +130,10 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('libstdc++.so', 'libstdc++_vendor.so'),
     'vendor/lib/hw/camera.msm8996.so': blob_fixup()
         .binary_regex_replace(b'service.bootanim.exit', b'service.bootanim.zzzz'),
+    'vendor/lib64/libril-qc-hal-qmi.so': blob_fixup()
+        .binary_regex_replace(b'android.hardware.radio.config@1.0.so', b'android.hardware.radio.c_shim@1.0.so')
+        .binary_regex_replace(b'android.hardware.radio.config@1.1.so', b'android.hardware.radio.c_shim@1.1.so')
+        .binary_regex_replace(b'android.hardware.radio.config@1.2.so', b'android.hardware.radio.c_shim@1.2.so'),
     ('vendor/lib64/libwvhidl.so',
      'vendor/lib64/mediadrm/libwvdrmengine.so'): blob_fixup()
         .add_needed('libcrypto_shim.so'),

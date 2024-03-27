@@ -7,6 +7,7 @@
 # Current blobs with ELF checks disabled:
 # libCB.so, libGLESv1_CM_adreno.so, libgsl.so, libq3dtools_adreno.so and libq3dtools_esx.so are unable to resolve the following symbol(s): __aeabi_ldivmod, __aeabi_uldivmod (32-bit)
 # lowi-server depends on libwifi-hal-ctrl, which is a GNU makefile targets
+# libril-qc-hal-qmi depends on android.hardware.radio.c_shim@1.{0..2} which are gnu makefile targets
 
 # ADSP - from daisy
 vendor/bin/adsprpcd|a5e878691577485c9f7ee33dfe02384a13f0a265
@@ -802,7 +803,7 @@ vendor/lib64/libqcmaputils.so|bc02f3f2cf2036c823e465f2bfbe7690201188bd
 vendor/lib64/libqcrilFramework.so|3d8f25d13533f6fa45a36b23feb250291b663370
 vendor/lib64/libqrtr.so|f4349657cad3dc73b6264b8e56c4978f145ef088
 vendor/lib64/libqsocket.so|8a1927456c480d66583cd1551bbe3f71d2bac42d
-vendor/lib64/libril-qc-hal-qmi.so|9f58de2abe6a3d67a341692c5870929a66f0b8b2
+vendor/lib64/libril-qc-hal-qmi.so;DISABLE_CHECKELF|9f58de2abe6a3d67a341692c5870929a66f0b8b2|181c78898f1d221b0de80b0c080da3b9e986d898
 vendor/lib64/libril-qc-ltedirectdisc.so|0c1aafc35d913980ace095e1225ff5d7a95325dc
 vendor/lib64/libril-qc-radioconfig.so|6ebbd05820a8710059e402ec314e0674eb8fdca0
 vendor/lib64/libril-qcril-hook-oem.so|a7f9913f870e93760c6ecfd1548704e356d41e2c
