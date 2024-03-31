@@ -70,9 +70,7 @@ persist.vendor.camera.video.ubwc=0
 persist.vendor.cne.feature=1
 
 # Data modules
-persist.data.iwlan.enable=true
-persist.data.mode=concurrent
-persist.data.netmgrd.qos.enable=true
+persist.vendor.data.mode=concurrent
 ro.vendor.use_data_netmgrd=true
 
 # Display
@@ -124,8 +122,6 @@ ro.vendor.extension_library=libqti-perfd-client.so
 
 # Radio
 DEVICE_PROVISIONED=1
-persist.net.doxlat=true
-persist.radio.apm_sim_not_pwdn=1
 persist.radio.multisim.config=dsds
 persist.vendor.radio.add_power_save=1
 persist.vendor.radio.apm_sim_not_pwdn=1
@@ -139,7 +135,6 @@ persist.vendor.radio.rat_on=combine
 persist.vendor.radio.sap_silent_pin=true
 persist.vendor.radio.sib16_support=1
 persist.vendor.radio.sw_mbn_update=0
-vendor.rild.libpath=/vendor/lib64/libril-qc-qmi-1.so
 ril.subscription.types=NV,RUIM
 ro.carrier.openmarket=true
 ro.telephony.call_ring.multiple=false
