@@ -38,10 +38,7 @@ lib_fixups: lib_fixups_user_type = {
     (
         'com.qualcomm.qti.dpm.api@1.0',
         'libwifi-hal-ctrl',
-        'vendor.qti.ims.callinfo@1.0',
-        'vendor.qti.ims.rcsconfig@1.0',
-        'vendor.qti.imsrtpservice@2.0',
-        'vendor.qti.imsrtpservice@2.1',
+        'vendor.qti.imsrtpservice@3.0',
     ): lib_fixup_vendor_suffix,
     (
         'android.hardware.radio.c_shim@1.0',
@@ -62,20 +59,11 @@ blob_fixups: blob_fixups_user_type = {
      'vendor/lib64/vendor.display.postproc@1.0.so',
      'vendor/lib64/com.qualcomm.qti.ant@1.0_vendor.so'): blob_fixup()
         .replace_needed('libhidlbase.so', 'libhidlbase-v32.so'),
-    'system_ext/etc/init/dpmd.rc': blob_fixup()
-        .binary_regex_replace(b'/system/product/bin/', b'/system/system_ext/bin/'),
-    ('system_ext/etc/permissions/com.qti.dpmframework.xml',
-     'system_ext/etc/permissions/dpmapi.xml'): blob_fixup()
-        .binary_regex_replace(b'/system/product/framework/', b'/system/system_ext/framework/'),
-    'system_ext/etc/permissions/qcrilhook.xml': blob_fixup()
-        .binary_regex_replace(b'/product/framework/', b'/system/system_ext/framework/'),
-    'system_ext/lib64/libdpmframework.so': blob_fixup()
-        .add_needed('libcutils_shim.so'),
     'system_ext/lib64/lib-imscamera.so': blob_fixup()
         .add_needed('libgui_shim.so'),
     'system_ext/lib64/lib-imsvideocodec.so': blob_fixup()
         .add_needed('libgui_shim.so')
-        .add_needed('libui_shim.so'),
+        .replace_needed('libqdMetaData.so', 'libqdMetaData.system.so'),
     'vendor/lib/libZEffectLib.so': blob_fixup()
         .add_needed('libui_shim.so'),
     'vendor/bin/gx_fpd': blob_fixup()
@@ -85,8 +73,6 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('libstdc++.so', 'libstdc++_vendor.so'),
     'vendor/bin/pm-service': blob_fixup()
         .add_needed('libutils-v33.so'),
-    'system_ext/etc/permissions/qti_libpermissions.xml': blob_fixup()
-        .binary_regex_replace(b'name="android.hidl.manager-V1.0-java', b'name="android.hidl.manager@1.0-java'),
     ('vendor/lib/libaudcal.so',
      'vendor/lib64/libaudcal.so'): blob_fixup()
         .binary_regex_replace(b'/data/vendor/misc/audio/acdbdata/delta/', b'/data/vendor/audio/acdbdata/delta/\x00\x00\x00\x00\x00'),
