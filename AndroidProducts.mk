@@ -15,8 +15,3 @@
 
 PRODUCT_MAKEFILES := \
     $(LOCAL_DIR)/lineage_axon7.mk
-
-COMMON_LUNCH_CHOICES := \
-    lineage_axon7-user \
-    lineage_axon7-userdebug \
-    lineage_axon7-eng
