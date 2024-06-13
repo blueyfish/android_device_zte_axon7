@@ -143,6 +143,7 @@ PRODUCT_PACKAGES += \
     android.hardware.camera.provider@2.4-service \
     android.hardware.camera.provider@2.5:64 \
     camera.device@3.2-impl \
+    libion.vendor \
     vendor.qti.hardware.camera.device@1.0
 
 # Configstore
@@ -221,6 +222,7 @@ PRODUCT_PACKAGES += \
     android.hidl.base@1.0.vendor \
     android.hidl.manager@1.0 \
     android.hidl.memory@1.0.vendor \
+    libhidlmemory.vendor \
     libhidltransport \
     libhidltransport.vendor \
     libhwbinder \
@@ -385,7 +387,9 @@ PRODUCT_PACKAGES += \
     android.hardware.radio.config@1.2.vendor \
     android.hardware.radio.deprecated@1.0.vendor \
     android.hardware.secure_element@1.0.vendor \
+    libnetutils.vendor \
     librmnetctl \
+    libsqlite.vendor \
     libxml2
 
 # Seccomp policy
