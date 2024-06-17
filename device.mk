@@ -264,7 +264,7 @@ PRODUCT_PACKAGES += \
 
 # Lights
 PRODUCT_PACKAGES += \
-    android.hardware.light@2.0-service.axon7
+    android.hardware.light-service.axon7
 
 # Lineage Health
 PRODUCT_PACKAGES += \
