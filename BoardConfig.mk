@@ -24,7 +24,6 @@
 PLATFORM_PATH := device/zte/axon7
 
 BUILD_BROKEN_ELF_PREBUILT_PRODUCT_COPY_FILES := true
-BUILD_BROKEN_INCORRECT_PARTITION_IMAGES := true
 
 # Assertions
 TARGET_BOARD_INFO_FILE ?= device/zte/axon7/board-info.txt
