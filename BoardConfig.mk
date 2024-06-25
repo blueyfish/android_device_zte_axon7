@@ -81,6 +81,9 @@ TARGET_KERNEL_CONFIG := vendor/zte/axon7_defconfig
 # Qualcomm support
 BOARD_USES_QCOM_HARDWARE := true
 
+# A/B
+AB_OTA_UPDATER := false
+
 # ANT+
 BOARD_ANT_WIRELESS_DEVICE := "qualcomm-hidl"
 
