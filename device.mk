@@ -157,16 +157,13 @@ PRODUCT_PACKAGES += \
     android.hardware.graphics.allocator@2.0-service \
     android.hardware.graphics.composer@2.1-service \
     android.hardware.graphics.mapper@2.0-impl \
-    android.hardware.memtrack@1.0-impl \
-    android.hardware.memtrack@1.0-service \
     calib.cfg \
     gralloc.msm8996 \
     hwcomposer.msm8996 \
     libqdMetaData.system \
-    libtinyxml \
-    memtrack.msm8996 \
     libdisplayconfig \
-    qdcm_calib_data_zteSAM_S6E3HA3_SAM_25601440_5P5Inch.xml
+    qdcm_calib_data_zteSAM_S6E3HA3_SAM_25601440_5P5Inch.xml \
+    vendor.qti.hardware.memtrack-service
 
 # Doze mode
 PRODUCT_PACKAGES += \
