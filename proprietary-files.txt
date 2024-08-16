@@ -657,9 +657,9 @@ vendor/lib64/vendor.qti.hardware.radio.ims@1.5.so|c5148ec13017daf48e0e4a1c359204
 vendor/lib64/vendor.qti.hardware.radio.ims@1.6.so|f9767027c0dc44adef2c01372af3ae57776d76ce
 vendor/lib64/vendor.qti.ims.callinfo@1.0.so;MODULE_SUFFIX=_vendor|a752c392c4f2dc03180f41bbe286a9daad915d21
 vendor/lib64/vendor.qti.ims.rcsconfig@1.0.so;MODULE_SUFFIX=_vendor|ba5ffc588422c1b0f3ac8135314db2c88d62671e
-vendor/lib64/vendor.qti.imsrtpservice@2.0.so|6ef5cd72d34c20e82cb0e58681a4aae9b0dac99a
+vendor/lib64/vendor.qti.imsrtpservice@2.0.so;MODULE_SUFFIX=_vendor|6ef5cd72d34c20e82cb0e58681a4aae9b0dac99a
 vendor/lib64/vendor.qti.imsrtpservice@2.1-service-Impl.so|9eb713ce4ffd38006bd0ca794a7e4152b33b3ded
-vendor/lib64/vendor.qti.imsrtpservice@2.1.so|6dbe703a5a8389c342008c950aaec7a3a260a055
+vendor/lib64/vendor.qti.imsrtpservice@2.1.so;MODULE_SUFFIX=_vendor|6dbe703a5a8389c342008c950aaec7a3a260a055
 
 # Keystore
 vendor/lib64/hw/keystore.msm8996.so
