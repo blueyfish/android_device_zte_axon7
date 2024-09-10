@@ -482,8 +482,8 @@ vendor/lib/libQSEEComAPI.so
 vendor/bin/hw/android.hardware.drm@1.2-service.widevine|e130b8f1c8d46d8a185b00cba5ff8a2a871ee94c
 vendor/etc/init/android.hardware.drm@1.2-service.widevine.rc|dee5b7838ac561a2292e89fc0c4ccd1932224215
 vendor/etc/vintf/manifest/manifest_android.hardware.drm@1.2-service.widevine.xml|1b556a6b981dfe8c5d62311b59758d370dd6dd10
-vendor/lib64/libwvhidl.so|049d9e9a82f66b6699611035a6f69f9d7af7c62d
-vendor/lib64/mediadrm/libwvdrmengine.so|9606c921acd992c32d9211d0c6ba92850773980e
+vendor/lib64/libwvhidl.so|a701374f4c0a6b6924b3f81c304505db48b3f9e1|72e2f46b74a0799aaae4976c0022e463d23f80d4
+vendor/lib64/mediadrm/libwvdrmengine.so|9576cf6a0350a3b6fdc4982cede62c542f257011|1c918c50899b9beec408ab8be5a7e46f04160d4c
 
 # Gatekeeper
 vendor/lib64/hw/gatekeeper.msm8996.so
