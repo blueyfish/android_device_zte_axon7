@@ -68,6 +68,7 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/lib/libZEffectLib.so': blob_fixup()
         .add_needed('libui_shim.so'),
     'vendor/bin/gx_fpd': blob_fixup()
+        .remove_needed('ld-android.so')
         .remove_needed('libunwind.so')
         .remove_needed('libbacktrace.so')
         .add_needed('libbinder_shim.so')
