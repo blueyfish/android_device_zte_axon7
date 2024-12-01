@@ -4,6 +4,9 @@
 //
 
 soong_namespace {
+    imports: [
+        "vendor/zte/axon7",
+    ],
 }
 
 install_symlink {
