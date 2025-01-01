@@ -159,7 +159,7 @@ PRODUCT_PACKAGES += \
     android.hardware.graphics.mapper@2.0-impl \
     calib.cfg \
     gralloc.msm8996 \
-    hwcomposer.msm8996 \
+    hwcomposer.qcom \
     libqdMetaData.system \
     libdisplayconfig \
     qdcm_calib_data_zteSAM_S6E3HA3_SAM_25601440_5P5Inch.xml \
