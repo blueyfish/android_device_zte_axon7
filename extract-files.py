@@ -50,7 +50,11 @@ lib_fixups: lib_fixups_user_type = {
 blob_fixups: blob_fixups_user_type = {
     ('system/lib64/com.qualcomm.qti.ant@1.0.so',
      'vendor/bin/hw/vendor.display.color@1.0-service',
-     'vendor/lib64/hw/com.qualcomm.qti.ant@1.0-impl.so'): blob_fixup()
+     'vendor/lib64/vendor.display.color@1.0.so',
+     'vendor/lib64/vendor.display.color@1.1.so',
+     'vendor/lib64/vendor.display.color@1.2.so',
+     'vendor/lib64/vendor.display.postproc@1.0.so',
+     'vendor/lib64/com.qualcomm.qti.ant@1.0_vendor.so'): blob_fixup()
         .replace_needed('libhidlbase.so', 'libhidlbase-v32.so'),
     'system_ext/etc/init/dpmd.rc': blob_fixup()
         .binary_regex_replace(b'/system/product/bin/', b'/system/system_ext/bin/'),

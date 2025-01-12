@@ -45,8 +45,8 @@ system/lib64/com.qualcomm.qti.ant@1.0.so|a393e4da10096e31fa89593989b893451a8df22
 -system/lib64/libantradio.so|fb958cb68c99c71455f969afdf96225f5110f0df
 
 # ANT+ (vendor)
-vendor/lib64/hw/com.qualcomm.qti.ant@1.0-impl.so|10444ef8178cbe0b2afebf08cf5102355ff78bd2|ff22a88e44d2bd76ed7c7e1ccb2b083115ec36be
-vendor/lib64/com.qualcomm.qti.ant@1.0_vendor.so
+vendor/lib64/hw/com.qualcomm.qti.ant@1.0-impl.so
+vendor/lib64/com.qualcomm.qti.ant@1.0_vendor.so|7b76253363187337e7209d1bff213c4bed7e9836|a9af2e365681aea4d6c3b99f3f1e5aef4390fea2
 
 # Audio
 vendor/lib64/libacdb-fts.so
