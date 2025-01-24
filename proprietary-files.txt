@@ -46,7 +46,7 @@ vendor/lib/rfsa/adsp/us-syncproximity.so
 
 # ANT+ (system) - from enchilada
 system/lib64/com.qualcomm.qti.ant@1.0.so|a393e4da10096e31fa89593989b893451a8df22b
--system/lib64/libantradio.so|fb958cb68c99c71455f969afdf96225f5110f0df
+-system/lib64/libantradio.so|fb958cb68c99c71455f969afdf96225f5110f0df|6af0409d6137261ab3e9f20564ca5ea7db8c0180
 
 # ANT+ (vendor)
 vendor/lib64/hw/com.qualcomm.qti.ant@1.0-impl.so

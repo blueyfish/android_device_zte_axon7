@@ -401,6 +401,7 @@ PRODUCT_PACKAGES += \
     libbinder_shim \
     libcutils_shim \
     libgui_shim \
+    libnativehelper_shim \
     libui_shim \
     libui_shim.vendor
 

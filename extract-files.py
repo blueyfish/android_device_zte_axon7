@@ -49,6 +49,8 @@ lib_fixups: lib_fixups_user_type = {
 }
 
 blob_fixups: blob_fixups_user_type = {
+    'system/lib64/libantradio.so': blob_fixup()
+        .add_needed('libnativehelper_shim.so'),
     ('system/lib64/com.qualcomm.qti.ant@1.0.so',
      'vendor/bin/hw/vendor.display.color@1.0-service',
      'vendor/lib64/vendor.display.color@1.0.so',
