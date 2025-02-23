@@ -183,7 +183,7 @@ vendor/lib/libmmcamera_eebinparse.so
 vendor/lib/libmmcamera_eeprom_util.so
 vendor/lib/libmmcamera_eztune_module.so
 vendor/lib/libmmcamera_facedetection_lib.so
-vendor/lib/libmmcamera_faceproc2.so
+vendor/lib/libmmcamera_faceproc2.so;FIX_SONAME|27f802a68cc8aab70ba0637fd60e5d5c52f606a0|c9bd574abab5daeb8005d8c12199b9cca419fb8a
 vendor/lib/libmmcamera_faceproc.so
 vendor/lib/libmmcamera_hdr_gb_lib.so|8928d0a88e0c789de3b71406919fadafc2d3a96c|1dd1cf2f638a3bfe76c8d68621744834ea8759b3
 vendor/lib/libmmcamera_hvx_add_constant.so
