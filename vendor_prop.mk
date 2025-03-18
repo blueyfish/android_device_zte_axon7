@@ -95,7 +95,6 @@ PRODUCT_PROPERTY_OVERRIDES += \
     persist.demo.hdmirotationlock=false \
     ro.opengles.version=196610 \
     ro.qualcomm.display.paneltype=1 \
-    ro.sf.lcd_density=640 \
     vendor.display.disable_rotator_split=1 \
     vendor.display.disable_scaler=1 \
     vendor.display.disable_skip_validate=1 \
