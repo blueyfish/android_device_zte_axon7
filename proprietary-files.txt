@@ -588,7 +588,7 @@ vendor/lib64/libsdmextension.so|47b7fcfb790df4417654c566af1a8a74d4bf3e2f
 vendor/lib64/libtinyxml2_1.so|56d4d5d0ea010f951de219c7b9fd2c9695a5b9d2
 
 # Graphics (Vulkan) - from daisy
-vendor/lib64/hw/vulkan.msm8953.so:vendor/lib64/hw/vulkan.msm8996.so;FIX_SONAME|8c01e237bdc542ca682cb97ce28f264135033fab|7345e5f8da9b6c629d0cc1100e5abd13857417cc
+vendor/lib64/hw/vulkan.msm8953.so:vendor/lib64/hw/vulkan.msm8996.so;FIX_SONAME|8c01e237bdc542ca682cb97ce28f264135033fab|25deac2a9cf6933e94cc7516c43051f0dda810bb
 
 # Graphics firmware
 vendor/firmware/a530_gpmu.fw2
