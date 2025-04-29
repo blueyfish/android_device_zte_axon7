@@ -149,9 +149,6 @@ LOC_HIDL_VERSION := 3.0
 # Filesystem
 TARGET_FS_CONFIG_GEN := $(PLATFORM_PATH)/config.fs
 
-# Init
-TARGET_INIT_VENDOR_LIB := //$(PLATFORM_PATH):libinit_msm8996
-
 # Keystore
 TARGET_PROVIDES_KEYMASTER := true
 
