@@ -98,6 +98,8 @@ blob_fixups: blob_fixups_user_type = {
      'vendor/lib64/libfpservice.so',
      'vendor/lib64/hw/gxfingerprint.default.so'): blob_fixup()
         .replace_needed('libstdc++.so', 'libstdc++_vendor.so'),
+    'vendor/lib/libmmcamera_llvd.so': blob_fixup()
+        .remove_needed('libllvd_smore.so'),
     'vendor/lib/libFNVfbEngineHAL.so': blob_fixup()
         .add_needed('libui_shim.so')
         .remove_needed('libandroid.so')

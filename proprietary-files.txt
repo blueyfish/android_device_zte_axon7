@@ -193,7 +193,7 @@ vendor/lib/libmmcamera_hvx_zzHDR.so
 vendor/lib/libmmcamera_imglib_faceproc_adspstub.so
 vendor/lib/libmmcamera_imglib.so
 vendor/lib/libmmcamera_interface.so
-vendor/lib/libmmcamera_llvd.so
+vendor/lib/libmmcamera_llvd.so|a6d195fcd2d00317c46cc4374a3e901ce0745a07|6324dd53a531ac64bf553e06ff4e6e22aa1c620b
 vendor/lib/libmmcamera_optizoom_lib.so
 vendor/lib/libmmcamera_ov8856_dual.so
 vendor/lib/libmmcamera_ov8856.so
