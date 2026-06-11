@@ -667,17 +667,8 @@ vendor/lib64/hw/keystore.msm8996.so
 vendor/lib/hw/keystore.msm8996.so
 
 # Media - from daisy
-system/lib/libFileMux.so|1c713da8d18f03deb33c3211761fc07dd57d6946
-system/lib/libOmxMux.so|6f1a1f5fc8f9a8683e6fb719b6fe51a68c6b0e84
-system/lib/libmmosal.so|9464733295e192301b2577f52fab720e72c0d152
-system/lib/libmmparser_lite.so|c7a218e32b16394035b2afcacb06174d0c46f295
-system/lib64/libFileMux.so|8d07dde58a8b629ccce4dd9c778e76a6513ca555
-system/lib64/libmmosal.so|9ceff2581e86d32bc2795dffb96ebe4bdc88f2f7
-system/lib64/libmmparser_lite.so|a4c043b3c3b29c58591e556e55b2175d90093230
-vendor/lib/libOmxVideoDSMode.so|84a6b99f5ad0c7dbe827eb01258cca4c790c0fe7
 vendor/lib/libOmxVpp.so|46e4928c392716943986a3b490680d3e08fdf3e4
 -vendor/lib/libgpustats.so|75fc8f58b071f3c27d708010e1b40eafba091a14
-vendor/lib/libmmosal_proprietary.so|4b0788590e1ecfccd3b20b3181a4add528acb2b6
 vendor/lib/libvpplibrary.so|816a79fe9a6d30e9402acb767119b9ee1c2c8aea
 vendor/lib/libvqzip.so|24e5eb30e5a2cdb544c8688d81d7cc75a1d85eaf
 -vendor/lib64/libgpustats.so|a899ae72983277442cdacf8f43271986c91ce710
