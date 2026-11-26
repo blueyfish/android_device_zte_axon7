@@ -105,6 +105,11 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/lib64/libfpservice.so': blob_fixup()
         .add_needed('libbinder_shim.so')
         .replace_needed('libstdc++.so', 'libstdc++_vendor.so'),
+    ('vendor/lib/libmmcamera_faceproc2.so',
+     'vendor/lib/libmmcamera_faceproc.so'): blob_fixup()
+        .clear_symbol_version('__aeabi_memcpy')
+        .clear_symbol_version('__aeabi_memset')
+        .clear_symbol_version('__gnu_Unwind_Find_exidx'),
     'vendor/lib/libmmcamera_llvd.so': blob_fixup()
         .remove_needed('libllvd_smore.so'),
     'vendor/lib/libFNVfbEngineHAL.so': blob_fixup()
