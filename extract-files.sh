@@ -98,7 +98,7 @@ function blob_fixup() {
         "${PATCHELF}" --add-needed "libbase_shim.so" "${2}"
         ;;
     # Shim libui GraphicBuffer lock functions
-    lib/lib-imsvideocodec.so|lib64/lib-imsvideocodec.so|vendor/lib/libFNVfbEngineHAL.so|vendor/lib/libZEffectLib.so)
+    system_ext/lib/lib-imsvideocodec.so|system_ext/lib64/lib-imsvideocodec.so|vendor/lib/libFNVfbEngineHAL.so|vendor/lib/libZEffectLib.so)
         "${PATCHELF}" --add-needed "libui_shim.so" "${2}"
         ;;
     # Patch service.bootanim.exit in camera HAL
