@@ -286,7 +286,7 @@ PRODUCT_PACKAGES += \
 
 # Lights
 PRODUCT_PACKAGES += \
-    android.hardware.light@2.0-service.zte_8996
+    android.hardware.light@2.0-service.axon7
 
 # LiveDisplay
 PRODUCT_PACKAGES += \
@@ -432,7 +432,7 @@ PRODUCT_COPY_FILES += \
 
 # Touch HAL
 PRODUCT_PACKAGES += \
-    vendor.lineage.touch@1.0-service.zte_8996
+    vendor.lineage.touch@1.0-service.axon7
 
 # Trust HAL
 PRODUCT_PACKAGES += \

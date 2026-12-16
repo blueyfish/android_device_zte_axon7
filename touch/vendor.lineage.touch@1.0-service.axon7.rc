@@ -1,4 +1,4 @@
-service vendor.touch-hal-1-0-zte_8996 /vendor/bin/hw/vendor.lineage.touch@1.0-service.zte_8996
+service vendor.touch-hal-1-0-axon7 /vendor/bin/hw/vendor.lineage.touch@1.0-service.axon7
     interface vendor.lineage.touch@1.0::IKeyDisabler default
     class hal
     user system
