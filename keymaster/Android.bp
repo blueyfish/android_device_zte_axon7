@@ -1,0 +1,23 @@
+// SPDX-FileCopyrightText: 2026 The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+
+cc_library_shared {
+    name: "android.hardware.keymaster@3.0-impl.axon7",
+    defaults: ["hidl_defaults"],
+    relative_install_path: "hw",
+    vendor: true,
+    srcs: ["KeymasterDevice.cpp"],
+
+    shared_libs: [
+        "liblog",
+        "libsoftkeymasterdevice",
+        "libcrypto",
+        "libkeymaster_portable",
+        "libpuresoftkeymasterdevice",
+        "libkeymaster3device",
+        "libhidlbase",
+        "libutils",
+        "libhardware",
+        "android.hardware.keymaster@3.0",
+    ],
+}
