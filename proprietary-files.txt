@@ -695,13 +695,13 @@ vendor/lib64/vendor.display.color@1.1.so|b33cbfa78d4f2dae56e0eff867b2e4f5ee81cf8
 vendor/lib64/vendor.display.color@1.2.so|0951ba1a52ff9437e4bad207675e658a822283f7
 vendor/lib64/vendor.display.postproc@1.0.so|33f73645cb390622180f20ac686dba14e0a01841
 
-# Power-off alarm - from LA.UM.8.6.r1-01900-89xx.0
--product/app/PowerOffAlarm/PowerOffAlarm.apk|2399da8803ff7229476611f371fc435f48138881
+# Power-off alarm - from daisy - QKQ1.191002.002
+-product/app/PowerOffAlarm/PowerOffAlarm.apk|46387fe02067df3c4c09ec49fff7737473ea1145
 vendor/bin/hw/vendor.qti.hardware.alarm@1.0-service|28c768324a36e12a8c4a1a968caa25ad94a160fe
 vendor/bin/power_off_alarm|a98e375328492c0405d1712722bca0effa8cf2bb
 vendor/etc/init/vendor.qti.hardware.alarm@1.0-service.rc|c9877b6cae0353d5fdea5bc23dba77101b3d6980
 vendor/lib64/hw/vendor.qti.hardware.alarm@1.0-impl.so|656009a5cc2b3bc52a7706579a192a1f3328f37c
-vendor/lib64/vendor.qti.hardware.alarm@1.0.so|00b41ba2e3737041c536d7a3fe87739edbd09516
+vendor/lib64/vendor.qti.hardware.alarm@1.0.so|78f8db9acff8b3461d6d37c747b1bdb59e547bb5
 
 # QMI - from fujisan - OPM1.171019.026
 system/etc/permissions/qti_libpermissions.xml:vendor/etc/permissions/qti_libpermissions.xml|ef3c88495f2f61a2d16e1445113a9d80f8db0e0a
