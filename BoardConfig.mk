@@ -23,8 +23,6 @@
 
 PLATFORM_PATH := device/zte/axon7
 
-TARGET_SPECIFIC_HEADER_PATH := $(PLATFORM_PATH)/include
-
 # Assertions
 TARGET_BOARD_INFO_FILE ?= device/zte/axon7/board-info.txt
 TARGET_OTA_ASSERT_DEVICE := ailsa_ii,axon7
