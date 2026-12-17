@@ -51,7 +51,7 @@ extern "C" IKeymasterDevice* HIDL_FETCH_IKeymasterDevice(const char* name) {
         // Wrap keymaster1_device_t in SoftKeymasterDevice (which uses SoftKeymasterContext
         // + Keymaster1Engine) and expose it as a keymaster2_device_t to AndroidKeymaster3Device.
         auto soft_km = new ::keymaster::SoftKeymasterDevice(
-            new ::keymaster::SoftKeymasterContext);
+            new ::keymaster::SoftKeymasterContext(::keymaster::KmVersion::KEYMASTER_3));
         keymaster_error_t err = soft_km->SetHardwareDevice(km1_dev);
         if (err != KM_ERROR_OK) {
             ALOGE("Error %d wrapping keymaster1 device in SoftKeymasterDevice", err);
