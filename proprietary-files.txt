@@ -881,9 +881,5 @@ vendor/app/TimeService/TimeService.apk|27f9b81621c446baa8c37581d9bfbca2fd67b496
 vendor/bin/time_daemon|75b8a6a14cfb4424499ccb2bf1cad011df295d0e
 vendor/lib64/libtime_genoff.so|06df52867790cdbbcc674a3a28d7ad7c8cc161ac
 
-# VR - from B32
-system/lib64/hw/vr.default.so|02bacbcce3501df81cbc9e1d1eb7e1c6314dd26b
-system/lib/hw/vr.default.so|c17c6814b921f212e2dfbb2045a4fe3a9ced5493
-
 # WiFi - from op3 - PKQ1.181203.001
 vendor/bin/cnss-daemon|608267c5ff979a1b102c46547be37ce1d2631324
