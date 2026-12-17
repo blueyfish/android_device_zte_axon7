@@ -67,8 +67,8 @@ function blob_fixup() {
     system_ext/etc/permissions/qcrilhook.xml|system_ext/etc/permissions/lpa.xml|system_ext/etc/permissions/telephonyservice.xml)
         sed -i "s/\/system\/framework\//\/system\/system_ext\/framework\//g" "${2}"
         ;;
-    # Provide shim for libdpmframework.so
-    system_ext/lib64/libdpmframework.so)
+    # Provide libcutils string functions
+    system_ext/lib64/libdpmframework.so|vendor/lib64/libril-qc-qmi-1.so)
         grep -q "libcutils_shim.so" "${2}" || "${PATCHELF}" --add-needed "libcutils_shim.so" "${2}"
         ;;
     # Load NXP container profiles from vendor
