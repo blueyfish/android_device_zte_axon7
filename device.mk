@@ -442,8 +442,7 @@ PRODUCT_PACKAGES += \
     hostapd \
     WifiOverlay \
     wpa_supplicant \
-    wpa_supplicant.conf \
-    wifi_symlinks
+    wpa_supplicant.conf
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/wcnss/p2p_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/p2p_supplicant_overlay.conf \
