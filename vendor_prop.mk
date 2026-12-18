@@ -46,6 +46,7 @@ PRODUCT_PROPERTY_OVERRIDES += \
     persist.ts.rtmakeup=false \
     persist.vendor.camera.HAL3.system.enabled=1 \
     persist.vendor.camera.HAL3.zte.enabled=1 \
+    persist.vendor.camera.HAL3.enabled=1 \
     persist.vendor.camera.preview.ubwc=0 \
     persist.vendor.camera.stats.test=5 \
     persist.vendor.camera.video.ubwc=0
