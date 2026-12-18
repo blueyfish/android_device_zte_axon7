@@ -100,7 +100,13 @@ function blob_fixup() {
     vendor/lib/hw/camera.msm8996.so)
         sed -i "s/service.bootanim.exit/service.bootanim.zzzz/g" "${2}"
         ;;
-    # Patch fingerprint blobs for VNDK
+    # Patch blobs for VNDK
+    vendor/lib/libFNVfbEngineHAL.so)
+        "${PATCHELF}" --remove-needed "libandroid.so" "${2}"
+        ;;
+    vendor/lib64/lib-dplmedia.so)
+        "${PATCHELF}" --remove-needed "libmedia.so" "${2}"
+        ;;
     vendor/bin/gx_fpd)
         "${PATCHELF}" --remove-needed "libunwind.so" "${2}"
         "${PATCHELF}" --remove-needed "libbacktrace.so" "${2}"
