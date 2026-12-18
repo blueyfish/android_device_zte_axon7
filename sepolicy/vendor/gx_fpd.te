@@ -38,7 +38,8 @@ allow gx_fpd gx_fpd_device:chr_file { read write ioctl open };
 allow gx_fpd ion_device:chr_file { read open ioctl };
 
 # Allow setting debug.fp.fail_count
-set_prop(gx_fpd, debug_prop)
+vendor_internal_prop(vendor_gx_fp_debug_prop)
+set_prop(gx_fpd, vendor_gx_fp_debug_prop)
 
 # R dir perms for firmware dir
 r_dir_file(gx_fpd, firmware_file)
