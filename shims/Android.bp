@@ -50,3 +50,50 @@ cc_library_shared {
     compile_multilib: "64",
     srcs: ["PermissionCache.cpp"],
 }
+
+// libimg_utils.so
+genrule {
+    name: "libimg_utils_shim_srcs",
+    out: [
+        "EndianUtils.cpp",
+        "SortedEntryVector.cpp",
+        "Input.cpp",
+        "Output.cpp",
+        "Orderable.cpp",
+        "TiffIfd.cpp",
+        "TiffWritable.cpp",
+        "TiffWriter.cpp",
+        "TiffEntry.cpp",
+        "TiffEntryImpl.cpp",
+        "ByteArrayOutput.cpp",
+        "DngUtils.cpp",
+        "StripSource.cpp",
+    ],
+    cmd: "cp frameworks/av/media/img_utils/src/*.cpp $(genDir)/",
+}
+
+cc_library_shared {
+    name: "libimg_utils_shim",
+    stem: "libimg_utils",
+    vendor: true,
+    compile_multilib: "32",
+
+    generated_sources: ["libimg_utils_shim_srcs"],
+
+    include_dirs: [
+        "frameworks/av/media/img_utils/include",
+    ],
+
+    shared_libs: [
+        "liblog",
+        "libutils",
+        "libcutils",
+    ],
+
+    cflags: [
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-fvisibility=hidden",
+    ],
+}
