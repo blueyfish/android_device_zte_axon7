@@ -68,7 +68,7 @@ function blob_fixup() {
         sed -i "s/\/system\/framework\//\/system\/system_ext\/framework\//g" "${2}"
         ;;
     # Provide libcutils string functions
-    system_ext/lib64/libdpmframework.so|vendor/lib64/libril-qc-qmi-1.so)
+    system_ext/lib64/libdpmframework.so)
         grep -q "libcutils_shim.so" "${2}" || "${PATCHELF}" --add-needed "libcutils_shim.so" "${2}"
         ;;
     # Load NXP container profiles from vendor
@@ -115,9 +115,18 @@ function blob_fixup() {
     vendor/lib64/hw/fingerprint.msm8996.so)
         "${PATCHELF}" --remove-needed "libandroid_runtime.so" "${2}"
         ;;
-    # Patch crashing issue in RIL library
+    # Patch and hex edit libril-qc-qmi-1.so for legacy support
     vendor/lib64/libril-qc-qmi-1.so)
+        # Provide libcutils string functions
+        grep -q "libcutils_shim.so" "${2}" || "${PATCHELF}" --add-needed "libcutils_shim.so" "${2}"
+        # Patch signal strength crashing: qcril_qmi_nas_send_known_gw_signal_strength
         sed -i 's|\xfc\x0f\x1e\xf8\xfd\x7b\x01\xa9|\x00\x00\x80\xd2\xc0\x03\x5f\xd6|' "${2}"
+        # Expand android::Parcel stack frame
+        sed -i 's|\xff\x43\x03\xd1\xfd\x7b\x0c\xa9\xfd\x03\x03\x91\x48\xd0\x3b\xd5\x08\x15\x40\xf9\xa8\x83\x1f\xf8\xe0\x47\x00\xb9|\
+            \xff\x43\x04\xd1\xfd\x7b\x10\xa9\xfd\x03\x04\x91\x48\xd0\x3b\xd5\x08\x15\x40\xf9\xa8\x83\x1f\xf8\xe0\x47\x00\xb9|' "${2}"
+        # Restore android::Parcel stack frame
+        sed -i 's|\xa9\x83\x5f\xf8\x1f\x01\x09\xeb\x81\x00\x00\x54\xfd\x7b\x4c\xa9\xff\x43\x03\x91\xc0\x03\x5f\xd6\xac\x28\xfe\x97|\
+            \xa9\x83\x5f\xf8\x1f\x01\x09\xeb\x81\x00\x00\x54\xfd\x7b\x50\xa9\xff\x43\x04\x91\xc0\x03\x5f\xd6\xac\x28\xfe\x97|' "${2}"
         ;;
     # Hex edit libaudcal.so to store acdbdata in new paths
     vendor/lib/libaudcal.so|vendor/lib64/libaudcal.so)
