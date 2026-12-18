@@ -43,3 +43,10 @@ cc_library {
     vendor_available: true,
     system_ext_specific: true,
 }
+
+cc_library_shared {
+    name: "libbinder_shim",
+    vendor: true,
+    compile_multilib: "64",
+    srcs: ["PermissionCache.cpp"],
+}

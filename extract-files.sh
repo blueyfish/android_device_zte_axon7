@@ -104,6 +104,7 @@ function blob_fixup() {
     vendor/bin/gx_fpd)
         "${PATCHELF}" --remove-needed "libunwind.so" "${2}"
         "${PATCHELF}" --remove-needed "libbacktrace.so" "${2}"
+        grep -q "libbinder_shim.so" "${2}" || "${PATCHELF}" --add-needed "libbinder_shim.so" "${2}"
         ;;
     vendor/lib64/hw/fingerprint.msm8996.so)
         "${PATCHELF}" --remove-needed "libandroid_runtime.so" "${2}"
