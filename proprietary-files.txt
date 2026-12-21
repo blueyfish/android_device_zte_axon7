@@ -655,7 +655,7 @@ vendor/lib64/vendor.qti.hardware.radio.ims@1.3.so|180f4852b68aa71e21924b90f2e5c3
 vendor/lib64/vendor.qti.hardware.radio.ims@1.4.so|4b811b0d5bfc3488cdda4f3bc636b2dd384b4671
 vendor/lib64/vendor.qti.hardware.radio.ims@1.5.so|c5148ec13017daf48e0e4a1c359204b2d51f234e
 vendor/lib64/vendor.qti.hardware.radio.ims@1.6.so|f9767027c0dc44adef2c01372af3ae57776d76ce
-vendor/lib64/vendor.qti.ims.callinfo@1.0.so|a752c392c4f2dc03180f41bbe286a9daad915d21
+vendor/lib64/vendor.qti.ims.callinfo@1.0.so;MODULE_SUFFIX=_vendor|a752c392c4f2dc03180f41bbe286a9daad915d21
 vendor/lib64/vendor.qti.ims.rcsconfig@1.0.so;MODULE_SUFFIX=_vendor|ba5ffc588422c1b0f3ac8135314db2c88d62671e
 vendor/lib64/vendor.qti.imsrtpservice@2.0.so|6ef5cd72d34c20e82cb0e58681a4aae9b0dac99a
 vendor/lib64/vendor.qti.imsrtpservice@2.1-service-Impl.so|9eb713ce4ffd38006bd0ca794a7e4152b33b3ded
