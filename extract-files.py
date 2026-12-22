@@ -72,7 +72,6 @@ blob_fixups: blob_fixups_user_type = {
         .remove_needed('ld-android.so')
         .remove_needed('libunwind.so')
         .remove_needed('libbacktrace.so')
-        .add_needed('libbinder_shim.so')
         .replace_needed('libstdc++.so', 'libstdc++_vendor.so'),
     'vendor/bin/pm-service': blob_fixup()
         .add_needed('libutils-v33.so'),
@@ -97,8 +96,10 @@ blob_fixups: blob_fixups_user_type = {
      'vendor/lib/libubifocus.so',
      'vendor/lib64/libfp_client.so',
      'vendor/lib64/libfpnav.so',
-     'vendor/lib64/libfpservice.so',
      'vendor/lib64/hw/gxfingerprint.default.so'): blob_fixup()
+        .replace_needed('libstdc++.so', 'libstdc++_vendor.so'),
+    'vendor/lib64/libfpservice.so': blob_fixup()
+        .add_needed('libbinder_shim.so')
         .replace_needed('libstdc++.so', 'libstdc++_vendor.so'),
     'vendor/lib/libmmcamera_llvd.so': blob_fixup()
         .remove_needed('libllvd_smore.so'),
