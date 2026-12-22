@@ -189,7 +189,7 @@ vendor/lib/libmmcamera_hdr_gb_lib.so|8928d0a88e0c789de3b71406919fadafc2d3a96c|1d
 vendor/lib/libmmcamera_hvx_add_constant.so
 vendor/lib/libmmcamera_hvx_grid_sum.so
 vendor/lib/libmmcamera_hvx_zzHDR.so
-vendor/lib/libmmcamera_imglib_faceproc_adspstub.so
+vendor/lib/libmmcamera_imglib_faceproc_adspstub.so|2da0909f7ee2a4bf4dc74a9ca16dc26d410bc484|c1a6c528a61acda7bfb6595524d273d6373fcaf4
 vendor/lib/libmmcamera_imglib.so
 vendor/lib/libmmcamera_interface.so
 vendor/lib/libmmcamera_llvd.so|a6d195fcd2d00317c46cc4374a3e901ce0745a07|e17c30e1004b57e2e0166f3f65b75114a17869d6

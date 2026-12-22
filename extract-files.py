@@ -110,6 +110,10 @@ blob_fixups: blob_fixups_user_type = {
         .clear_symbol_version('__aeabi_memcpy')
         .clear_symbol_version('__aeabi_memset')
         .clear_symbol_version('__gnu_Unwind_Find_exidx'),
+    'vendor/lib/libmmcamera_imglib_faceproc_adspstub.so': blob_fixup()
+        .clear_symbol_version('remote_handle_close')
+        .clear_symbol_version('remote_handle_invoke')
+        .clear_symbol_version('remote_handle_open'),
     'vendor/lib/libmmcamera_llvd.so': blob_fixup()
         .remove_needed('libllvd_smore.so')
         .sig_replace('c4 4f 00 00 16 04 00 00', 'c4 4f 00 00 00 00 00 00')
