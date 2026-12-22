@@ -4,6 +4,10 @@
 # enchilada Package version: OnePlus/OnePlus6/OnePlus6:9/PKQ1.180716.001/1901231401:user/release-keys
 # op3 Package version: OnePlus/OnePlus3/OnePlus3:9/PKQ1.181203.001/1911042107
 
+# Current blobs with ELF checks disabled:
+# libCB.so, libGLESv1_CM_adreno.so, libgsl.so, libq3dtools_adreno.so and libq3dtools_esx.so are unable to resolve the following symbol(s): __aeabi_ldivmod, __aeabi_uldivmod (32-bit)
+# lowi-server depends on libwifi-hal-ctrl, which is a GNU makefile targets
+
 # ADSP - from daisy
 vendor/bin/adsprpcd|a5e878691577485c9f7ee33dfe02384a13f0a265
 vendor/lib64/libadsprpc.so|3dd28423f6b786584a1c80b2cdb6e22a1c00b0ae
@@ -491,7 +495,7 @@ vendor/lib/hw/gatekeeper.msm8996.so
 
 # GPS - from daisy
 vendor/bin/loc_launcher|06793983f836a9b42b5ff3848f8fe177134c1379
-vendor/bin/lowi-server|1fe78b543c14196169ab411acfd9dabbfb4636dd
+vendor/bin/lowi-server;DISABLE_CHECKELF|1fe78b543c14196169ab411acfd9dabbfb4636dd
 vendor/bin/slim_daemon|afca96474570012eabb7ef9cecb175948d69e1df
 vendor/bin/xtra-daemon|20ec9dc7d1785a1789e57cf55f8b49b79fde374c
 vendor/bin/xtwifi-client|7d737eca493d57e29cb44e0bc658dda93fc44fe4
@@ -539,17 +543,17 @@ vendor/lib64/libfpservice.so|af1bdecede039bea28b223bde0d025acd5ffc44b|7bc6bcaf6d
 # Graphics (Adreno) - from daisy
 vendor/lib/egl/eglSubDriverAndroid.so|fd8988a606cec377e01127be389c98fffd0121a6
 vendor/lib/egl/libEGL_adreno.so|3ce5d0adb97ec329fb0069295964fdcc9ece0041
-vendor/lib/egl/libGLESv1_CM_adreno.so|7254635133cb608459f9deeed36a9d2852068714
+vendor/lib/egl/libGLESv1_CM_adreno.so;DISABLE_CHECKELF|7254635133cb608459f9deeed36a9d2852068714
 vendor/lib/egl/libGLESv2_adreno.so|15104ce575d5fb6282502fcf73ea27b6f52429bc
-vendor/lib/egl/libq3dtools_adreno.so|dcdc5c6af04432c550c71f6df204145e68a3078c
-vendor/lib/egl/libq3dtools_esx.so|eadac5e71c56de30d581b74e201a059f1981737f
+vendor/lib/egl/libq3dtools_adreno.so;DISABLE_CHECKELF|dcdc5c6af04432c550c71f6df204145e68a3078c
+vendor/lib/egl/libq3dtools_esx.so;DISABLE_CHECKELF|eadac5e71c56de30d581b74e201a059f1981737f
 vendor/lib/egl/libQTapGLES.so|485477504094831f29fc9aa895efb075d26d3a1b
 vendor/lib/libadreno_utils.so|ba50dbaf27931086e91fbf73313bf98e2b651b78
 vendor/lib/libbccQTI.so|d1f73b42cedc9fd11f457b936bbfb48a8dd64560
 vendor/lib/libC2D2.so|de7b00108732e11294e0b5a4156ac1a333e0c174
 vendor/lib/libc2d30_bltlib.so|4a486823ef2a9ea14f4f02c9eb9053ac5fb028af
-vendor/lib/libCB.so|15986a50f98c979833e5d651eedcffaf19e54e3b
-vendor/lib/libgsl.so|d7da6a1bfdf3ae420ba5c3d4430463091330430a
+vendor/lib/libCB.so;DISABLE_CHECKELF|15986a50f98c979833e5d651eedcffaf19e54e3b
+vendor/lib/libgsl.so;DISABLE_CHECKELF|d7da6a1bfdf3ae420ba5c3d4430463091330430a
 vendor/lib/libllvm-glnext.so|ce82c2b8b5d4dd7d913101b7c59cbbbe77a24c3a
 vendor/lib/libllvm-qcom.so|592de29030d7bc245e5f3e6a3d4bbe9c162148e7
 vendor/lib/libOpenCL.so|4afbe035c27fc854280edc3c18059ef30496c69a
