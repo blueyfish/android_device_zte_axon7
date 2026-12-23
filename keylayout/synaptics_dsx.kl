@@ -27,5 +27,5 @@
 
 key 158    BACK          VIRTUAL
 key 102    HOME          VIRTUAL
-key 187    APP_SWITCH    VIRTUAL
+key 139    APP_SWITCH    VIRTUAL
 key 143    WAKEUP
