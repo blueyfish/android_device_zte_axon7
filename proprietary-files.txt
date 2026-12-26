@@ -532,9 +532,9 @@ vendor/lib64/vendor.qti.gnss@3.0.so|c5ed668d324e7c898ca026fc12dad8829cd8a944
 vendor/bin/gx_fpd|752f45dbd77cb5901d52897df0669fad2d45f949|a2768050f0b6c43ebdfe447cd1646bedc0e094ba
 vendor/lib64/hw/fingerprint.goodix.so:vendor/lib64/hw/fingerprint.msm8996.so|7ef04835b4de1901d75a214edee91d25a96cd922
 vendor/lib64/hw/gxfingerprint.default.so
-vendor/lib64/libfp_client.so|582836dc38a08dfac30979fd70c81002f4c8d968
+vendor/lib64/libfp_client.so|f245c14157782fb3711d8a7bd920510dc9f61a70
 vendor/lib64/libfpnav.so
-vendor/lib64/libfpservice.so|372f430c3ffa16b92675ae3556a0cb00a1de3de2
+vendor/lib64/libfpservice.so|17d047cc4563146dbf9ddcb3c20e7ba2043e5436
 
 # Graphics (Adreno) - from daisy - QKQ1.191002.002
 vendor/lib/egl/eglSubDriverAndroid.so|fd8988a606cec377e01127be389c98fffd0121a6
